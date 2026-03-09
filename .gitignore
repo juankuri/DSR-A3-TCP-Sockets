@@ -1,0 +1,16 @@
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+nb-configuration.xml
+nbactions.xml
+nbproject/
+.nb-gradle/
+*.DS_Store
